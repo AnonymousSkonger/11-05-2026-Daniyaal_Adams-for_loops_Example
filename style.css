@@ -1,0 +1,16 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #bebebe;
+    margin: 20px;
+}
+h1{
+    color: #333;
+}
+#employeeList{
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #808080;
+    border: 1px solid #ccc;
+    color: #404040;
+    border-radius: 2rem;
+}
